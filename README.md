@@ -1,6 +1,6 @@
-# Sealook Island — legal pages
+# Sealook Dash Island — legal pages
 
-The privacy policy, terms of service, support and account-deletion pages for the mobile game Sealook Island (Korean · English · Japanese on each page), served by GitHub Pages:
+The privacy policy, terms of service, support and account-deletion pages for the mobile game Sealook Dash Island (Korean · English · Japanese on each page), served by GitHub Pages:
 
 - https://animatedbreath.github.io/Sealook-Island-Legal/privacy-policy.html
 - https://animatedbreath.github.io/Sealook-Island-Legal/terms.html
